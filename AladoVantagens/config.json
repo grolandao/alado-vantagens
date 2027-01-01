@@ -1,0 +1,41 @@
+{
+  // alado-vantagens. Cada vantagem fica num arquivo da pasta vantagens/, e vem desligada. Para ligar: "ativo": true no arquivo dela.
+  // Mudou algo? No chat do jogo: !vantagensrecarregar
+  "ativo": true,
+
+  // Quem é admin aqui: os grupos do alado-comandos e, se quiser, uids
+  "admin": { "grupos": ["admin"], "uids": [] },
+
+  // Os comandos do módulo. O de cada vantagem fica no arquivo dela
+  "comandos": {
+    "lista": { "ativo": true, "nome": "vantagens", "apelidos": [], "ajuda": "as vantagens que você tem e as que pode usar", "escondido": false },
+    "dar": { "ativo": true, "nome": "vantagemdar", "apelidos": [], "ajuda": "dá uma vantagem: !vantagemdar jogador vantagem 1h", "escondido": false },
+    "tirar": { "ativo": true, "nome": "vantagemtirar", "apelidos": [], "ajuda": "tira uma vantagem de um jogador", "escondido": false },
+    "recarregar": { "ativo": true, "nome": "vantagensrecarregar", "apelidos": [], "ajuda": "lê o config.json e a pasta vantagens de novo", "escondido": false }
+  },
+
+  // Tempo entre dois pedidos da mesma pessoa no chat
+  "intervalo": "3s",
+
+  // Quem morre de queda ou veneno: conta como quem matou o último jogador que bateu até este tempo antes. "0s" = ninguém
+  "golpe_final": "30s",
+
+  // De onde vem "está em combate", para as vantagens com "em_combate": "barra"
+  "combate": { "pvp": true, "modos": true },
+
+  "avisos": {
+    "ativo": true,
+    // Avisa que a vantagem está acabando. "0s" = não avisa
+    "antes_de_acabar": "1min",
+    // Diz a quem bateu por que não feriu
+    "golpe_barrado": true,
+    // Tempo mínimo entre dois avisos desses para a mesma pessoa
+    "intervalo": "10s"
+  },
+
+  // enviar: eventos para outros módulos e para a API. gravar: AladoCore/logs/registros/vantagens-<dia>.jsonl
+  "eventos": { "enviar": true, "gravar": true },
+
+  // Só os textos que você quer trocar. "" = não mostra. A lista está em docs/configuracao.md
+  "textos": {}
+}

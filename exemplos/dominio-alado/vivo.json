@@ -1,0 +1,50 @@
+// Valores do Domínio Alado. Precisa do alado-modos: sem ele, apague o que está em "modos".
+{
+  "ativo": true,
+  "nome": "Vivo",
+  "descricao": "Por um tempo, você e os outros jogadores não se ferem. Bichos, chefes e raids ferem normal.",
+  "efeito": "sem_pvp",
+  "comando": {
+    "ativo": true,
+    "nome": "vivo",
+    "apelidos": [],
+    "ajuda": "por um tempo, sem dano entre você e os outros jogadores",
+    "escondido": false
+  },
+  "regras": {
+    "quem": "todos",
+    "modos": [
+      "pve"
+    ],
+    "nivel": {
+      "de": 0,
+      "ate": 250
+    },
+    "custo": {
+      "DogCoin": 1000
+    },
+    "espera": "2d",
+    "espera_conta": "do_fim",
+    "limite": {
+      "usos": 0,
+      "em": "1d"
+    },
+    "em_combate": "barra",
+    "so_em": [],
+    "nao_em": []
+  },
+  "grupo": "protecao",
+  "dura": {
+    "tempo": "1d",
+    "mortes": 0,
+    "conta_fora": true,
+    "so_no_modo": true
+  },
+  "sem_pvp": {
+    "pals_de_base": false,
+    "zona_de_pvp": true,
+    "luta_combinada": true
+  },
+  "na_lista": true,
+  "textos": {}
+}

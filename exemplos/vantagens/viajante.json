@@ -1,0 +1,44 @@
+// Quem está abaixo do nível 20 não perde nada ao morrer por 10 minutos, de graça, uma vez por dia.
+{
+  "ativo": true,
+  "nome": "Viajante",
+  "descricao": "Por 10 minutos você não perde nada ao morrer. Só até o nível 19.",
+  "efeito": "guardar_itens",
+  "comando": {
+    "ativo": true,
+    "nome": "viajante",
+    "apelidos": [],
+    "ajuda": "10 minutos sem perder nada ao morrer",
+    "escondido": false
+  },
+  "regras": {
+    "quem": "todos",
+    "modos": [],
+    "nivel": {
+      "de": 0,
+      "ate": 19
+    },
+    "custo": {},
+    "espera": "0s",
+    "espera_conta": "do_fim",
+    "limite": {
+      "usos": 1,
+      "em": "1d"
+    },
+    "em_combate": "barra",
+    "so_em": [],
+    "nao_em": []
+  },
+  "grupo": "",
+  "dura": {
+    "tempo": "10min",
+    "mortes": 0,
+    "conta_fora": true,
+    "so_no_modo": true
+  },
+  "guardar_itens": {
+    "solta": "None"
+  },
+  "na_lista": true,
+  "textos": {}
+}

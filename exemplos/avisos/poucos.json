@@ -1,0 +1,9 @@
+// Só o essencial no chat. Copie "textos" para o config.json: texto vazio não é mostrado.
+{
+  "textos": {
+    "cobrado": "",
+    "acabando": "",
+    "barrou_dele": "{alvo} está protegido.",
+    "barrou_meu": "Você está protegido, e não fere ninguém."
+  }
+}

@@ -1,0 +1,7 @@
+// "dura.tempo" se escreve "2h"
+{
+ "efeito": "sem_pvp",
+ "dura": {
+  "tempo": "2 horas"
+ }
+}

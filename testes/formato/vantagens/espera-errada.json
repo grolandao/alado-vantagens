@@ -1,0 +1,7 @@
+// ou "uma_vez"
+{
+ "efeito": "sem_pvp",
+ "regras": {
+  "espera": "nunca"
+ }
+}

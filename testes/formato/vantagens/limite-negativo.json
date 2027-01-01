@@ -1,0 +1,9 @@
+// "regras.limite.usos" é um número inteiro
+{
+ "efeito": "sem_pvp",
+ "regras": {
+  "limite": {
+   "usos": -1
+  }
+ }
+}

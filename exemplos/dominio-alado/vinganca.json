@@ -1,0 +1,49 @@
+// Valores do Domínio Alado. Precisa do alado-modos: sem ele, apague o que está em "modos".
+{
+  "ativo": true,
+  "nome": "Vingança",
+  "descricao": "Mostra a distância e a direção de quem matou você.",
+  "efeito": "achar_matador",
+  "comando": {
+    "ativo": true,
+    "nome": "vinganca",
+    "apelidos": [],
+    "ajuda": "onde está quem matou você",
+    "escondido": false
+  },
+  "regras": {
+    "quem": "todos",
+    "modos": [
+      "mrc"
+    ],
+    "nivel": {
+      "de": 0,
+      "ate": 250
+    },
+    "custo": {},
+    "espera": "0s",
+    "espera_conta": "do_fim",
+    "limite": {
+      "usos": 0,
+      "em": "1d"
+    },
+    "em_combate": "deixa",
+    "so_em": [],
+    "nao_em": []
+  },
+  "grupo": "",
+  "achar_matador": {
+    "janela": "15min",
+    "direcao": true,
+    "sozinha": false,
+    "z_minimo": -20000,
+    "marcador": {
+      "ativo": true,
+      "a_cada": "30s",
+      "icone": 0,
+      "tentativas": 3
+    }
+  },
+  "na_lista": true,
+  "textos": {}
+}

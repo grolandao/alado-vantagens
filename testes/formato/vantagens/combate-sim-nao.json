@@ -1,0 +1,7 @@
+// "regras.em_combate" só pode ser "barra" ou "deixa"
+{
+ "efeito": "sem_pvp",
+ "regras": {
+  "em_combate": false
+ }
+}

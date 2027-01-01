@@ -1,0 +1,7 @@
+// "dura.tempo" é um tempo entre aspas
+{
+ "efeito": "sem_pvp",
+ "dura": {
+  "tempo": "0s"
+ }
+}

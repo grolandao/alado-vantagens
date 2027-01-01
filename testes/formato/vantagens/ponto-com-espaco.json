@@ -1,0 +1,7 @@
+// "voltar_ao_corpo.ponto" é o id de um ponto
+{
+ "efeito": "voltar_ao_corpo",
+ "voltar_ao_corpo": {
+  "ponto": "Meu Ponto"
+ }
+}

@@ -1,0 +1,8 @@
+// "comandos.lista.nome" é um nome sem espaço
+{
+ "comandos": {
+  "lista": {
+   "nome": "1 2"
+  }
+ }
+}

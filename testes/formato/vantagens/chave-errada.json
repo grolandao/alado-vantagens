@@ -1,0 +1,9 @@
+// "regras.nivl" não existe; você quis dizer "nivel"?
+{
+ "efeito": "sem_pvp",
+ "regras": {
+  "nivl": {
+   "de": 1
+  }
+ }
+}

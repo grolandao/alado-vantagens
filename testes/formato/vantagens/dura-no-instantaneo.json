@@ -1,0 +1,7 @@
+// "dura" não vale com "voltar_ao_corpo"
+{
+ "efeito": "voltar_ao_corpo",
+ "dura": {
+  "tempo": "1h"
+ }
+}

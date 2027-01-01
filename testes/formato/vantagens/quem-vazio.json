@@ -1,0 +1,7 @@
+// "regras.quem" é "todos"
+{
+ "efeito": "sem_pvp",
+ "regras": {
+  "quem": []
+ }
+}

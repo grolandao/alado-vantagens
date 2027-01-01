@@ -1,0 +1,48 @@
+// Valores do Domínio Alado. Precisa do alado-modos: sem ele, apague o que está em "modos".
+{
+  "ativo": true,
+  "nome": "Seguro",
+  "descricao": "Por um tempo, na morte cai só a mochila: o equipamento fica.",
+  "efeito": "guardar_itens",
+  "comando": {
+    "ativo": true,
+    "nome": "seguro",
+    "apelidos": [],
+    "ajuda": "por um tempo, na morte cai só a mochila",
+    "escondido": false
+  },
+  "regras": {
+    "quem": "todos",
+    "modos": [
+      "mrc"
+    ],
+    "nivel": {
+      "de": 0,
+      "ate": 250
+    },
+    "custo": {
+      "DogCoin": 500
+    },
+    "espera": "1h",
+    "espera_conta": "do_fim",
+    "limite": {
+      "usos": 0,
+      "em": "1d"
+    },
+    "em_combate": "barra",
+    "so_em": [],
+    "nao_em": []
+  },
+  "grupo": "protecao",
+  "dura": {
+    "tempo": "1h",
+    "mortes": 0,
+    "conta_fora": true,
+    "so_no_modo": true
+  },
+  "guardar_itens": {
+    "solta": "Item"
+  },
+  "na_lista": true,
+  "textos": {}
+}

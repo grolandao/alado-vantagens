@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.22)
+get_filename_component(NOME "${CMAKE_CURRENT_SOURCE_DIR}" NAME)
+project(${NOME})
+file(GLOB FONTES CONFIGURE_DEPENDS src/*.cpp)
+add_library(${NOME} SHARED ${FONTES})
+# ALADO_CORE: os cabeçalhos do core, postos aqui pelo compilar-modulo.sh
+target_include_directories(${NOME} PRIVATE ALADO_CORE/include ALADO_CORE/terceiros)
+set_target_properties(${NOME} PROPERTIES CXX_VISIBILITY_PRESET hidden VISIBILITY_INLINES_HIDDEN ON)
+target_compile_options(${NOME} PRIVATE -fno-gnu-unique)
+target_link_libraries(${NOME} PRIVATE UE4SS)

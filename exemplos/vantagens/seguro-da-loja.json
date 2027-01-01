@@ -1,0 +1,45 @@
+// Sem comando: só o site, a loja ou o admin dão. O tempo só corre com a pessoa no servidor.
+// Ação: vantagens.dar com uid, vantagem e, se quiser, tempo ou mortes.
+{
+  "ativo": true,
+  "nome": "Seguro total",
+  "descricao": "Nas suas próximas 3 mortes você não perde nada. Comprado no site.",
+  "efeito": "guardar_itens",
+  "comando": {
+    "ativo": false,
+    "nome": "seguro-da-loja",
+    "apelidos": [],
+    "ajuda": "",
+    "escondido": false
+  },
+  "regras": {
+    "quem": "todos",
+    "modos": [],
+    "nivel": {
+      "de": 0,
+      "ate": 250
+    },
+    "custo": {},
+    "espera": "0s",
+    "espera_conta": "do_fim",
+    "limite": {
+      "usos": 0,
+      "em": "1d"
+    },
+    "em_combate": "barra",
+    "so_em": [],
+    "nao_em": []
+  },
+  "grupo": "",
+  "dura": {
+    "tempo": "30d",
+    "mortes": 3,
+    "conta_fora": false,
+    "so_no_modo": true
+  },
+  "guardar_itens": {
+    "solta": "None"
+  },
+  "na_lista": true,
+  "textos": {}
+}

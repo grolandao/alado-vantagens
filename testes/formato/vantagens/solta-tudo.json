@@ -1,0 +1,7 @@
+// "guardar_itens.solta" só pode ser "None" ou "Item" ou "ItemAndEquipment"
+{
+ "efeito": "guardar_itens",
+ "guardar_itens": {
+  "solta": "All"
+ }
+}

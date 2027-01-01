@@ -1,0 +1,9 @@
+// "regras.custo" é um grupo com o id do item
+{
+ "efeito": "sem_pvp",
+ "regras": {
+  "custo": [
+   "Money"
+  ]
+ }
+}

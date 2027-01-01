@@ -1,0 +1,10 @@
+// "regras.nivel.de" não pode ser maior
+{
+ "efeito": "sem_pvp",
+ "regras": {
+  "nivel": {
+   "de": 50,
+   "ate": 20
+  }
+ }
+}

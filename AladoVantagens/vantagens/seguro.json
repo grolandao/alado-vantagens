@@ -1,0 +1,24 @@
+{
+  "ativo": false,
+  "nome": "Seguro",
+  "descricao": "Por um tempo, na morte cai só a mochila: o equipamento fica.",
+  "efeito": "guardar_itens",
+  "comando": { "ativo": true, "nome": "seguro", "apelidos": [], "ajuda": "por um tempo, na morte cai só a mochila", "escondido": false },
+  "regras": {
+    "quem": "todos",
+    "modos": [],
+    "nivel": { "de": 0, "ate": 250 },
+    "custo": {},
+    "espera": "1h",
+    "espera_conta": "do_fim",
+    "limite": { "usos": 0, "em": "1d" },
+    "em_combate": "barra",
+    "so_em": [],
+    "nao_em": []
+  },
+  "grupo": "",
+  "dura": { "tempo": "1h", "mortes": 0, "conta_fora": true, "so_no_modo": true },
+  "guardar_itens": { "solta": "Item" },
+  "na_lista": true,
+  "textos": {}
+}

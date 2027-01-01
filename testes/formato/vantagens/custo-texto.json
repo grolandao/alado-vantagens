@@ -1,0 +1,9 @@
+// "regras.custo.Money" é um número inteiro
+{
+ "efeito": "sem_pvp",
+ "regras": {
+  "custo": {
+   "Money": "100"
+  }
+ }
+}

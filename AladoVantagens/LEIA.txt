@@ -1,0 +1,18 @@
+AladoVantagens 1.0.0: vantagens que o jogador liga por comando (!seguro, !vivo, !intacto, !resurgir, !vinganca), de graça ou por itens.
+
+Precisa do AladoCore ligado. Para os comandos do chat, do AladoComandos. Com o AladoModos, use a versão 1.2.0 ou mais nova.
+
+INSTALAR (com o servidor parado)
+  1. Copie a pasta AladoVantagens para Pal/Binaries/Linux/ue4ss/Mods/
+  2. Em Mods/AladoCore/modulos.json, ponha "AladoVantagens" na lista "modulos", depois do AladoComandos
+  3. Ligue o servidor
+
+LIGAR UMA VANTAGEM
+  Tudo vem desligado. Em vantagens/, abra o arquivo dela e ponha "ativo": true. Ali também ficam o preço, o tempo, a espera, o limite e quem pode.
+  Reinicie o servidor na primeira vez. Depois disso, mudou um arquivo: !vantagensrecarregar no chat.
+  Para criar outra, copie vantagens/_modelo.json com outro nome: o nome do arquivo é o id dela.
+
+ATUALIZAR
+  Troque modulo.so e vantagens/_modelo.json. Não apague config.json, vantagens/ nem dados/: em dados/ está o que cada jogador pagou.
+
+Guia completo e erros comuns: https://github.com/grolandao/alado-vantagens

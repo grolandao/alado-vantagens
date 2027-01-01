@@ -1,0 +1,12 @@
+// "achar_matador.sozinha" não junta com "custo"
+{
+ "efeito": "achar_matador",
+ "regras": {
+  "custo": {
+   "Money": 5
+  }
+ },
+ "achar_matador": {
+  "sozinha": true
+ }
+}

@@ -1,0 +1,7 @@
+// "dura.mortes" só vale com
+{
+ "efeito": "sem_pvp",
+ "dura": {
+  "mortes": 2
+ }
+}

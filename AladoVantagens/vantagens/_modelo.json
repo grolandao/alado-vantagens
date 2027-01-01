@@ -1,0 +1,87 @@
+{
+  // Copie este arquivo com outro nome (minúsculas, sem espaço): o nome do arquivo é o id da vantagem. Arquivo que começa com _ não é lido.
+  // Este exemplo: quem está abaixo do nível 20 não perde nada ao morrer por 10 minutos, de graça, uma vez por dia.
+  "ativo": false,
+  "nome": "Viajante",
+  "descricao": "Por 10 minutos você não perde nada ao morrer.",
+
+  // O que ela faz. Só um:
+  //   "guardar_itens"    na morte cai menos
+  //   "sem_pvp"          sem dano entre a pessoa e os outros jogadores e os Pals deles, nos dois sentidos
+  //   "voltar_ao_corpo"  leva de volta ao lugar da última morte
+  //   "achar_matador"    diz onde está quem matou
+  "efeito": "guardar_itens",
+
+  // O comando do chat, sem a !. Com "ativo": false, só o admin e a loja dão a vantagem
+  "comando": { "ativo": true, "nome": "viajante", "apelidos": [], "ajuda": "10 minutos sem perder nada ao morrer", "escondido": false },
+
+  "regras": {
+    // "todos", um grupo do alado-comandos ("vip"), um uid, ou uma lista: ["vip", "admin"]
+    "quem": "todos",
+    // Modos do alado-modos: ["pvp"]. Vazio = qualquer um
+    "modos": [],
+    "nivel": { "de": 0, "ate": 19 },
+    // Id do item e quantidade: { "Money": 1000, "DogCoin": 5 }. Vazio = de graça
+    "custo": {},
+    // Para usar de novo. "0s" = sem espera; "uma_vez" = só uma vez na vida
+    "espera": "0s",
+    // "do_fim": a espera conta de quando a vantagem acaba. "do_comeco": de quando foi ligada
+    "espera_conta": "do_fim",
+    // No máximo tantos usos em tanto tempo. 0 = sem limite
+    "limite": { "usos": 1, "em": "1d" },
+    // Em combate: "barra" ou "deixa"
+    "em_combate": "barra",
+    // Zonas do alado-zonas, pelo id ou pela etiqueta: só nelas, ou menos nelas
+    "so_em": [],
+    "nao_em": []
+  },
+
+  // Só para guardar_itens e sem_pvp
+  "dura": {
+    // "10min", "1d 12h" ou "sempre"
+    "tempo": "10min",
+    // guardar_itens: quantas mortes ela cobre antes de acabar. 0 = todas as do tempo
+    "mortes": 0,
+    // true: o tempo passa também com a pessoa fora do servidor
+    "conta_fora": true,
+    // true: se a pessoa troca para um modo que não está em "modos", ela para de valer até voltar
+    "so_no_modo": true
+  },
+
+  // Uma palavra igual em várias vantagens: só uma delas por vez. "" = junta com qualquer outra
+  "grupo": "",
+
+  // O que cai: "None" (nada), "Item" (a mochila) ou "ItemAndEquipment" (os Pals ficam). Nunca cai mais do que já ia cair
+  "guardar_itens": { "solta": "None" },
+
+  // Os grupos dos outros efeitos, para quando você trocar o "efeito" acima:
+  // "sem_pvp": {
+  //   "pals_de_base": true,     também entre a pessoa e os Pals das bases dos outros
+  //   "zona_de_pvp": true,      numa zona de PvP liberado todos se ferem, mesmo com a vantagem
+  //   "luta_combinada": true    o mesmo numa luta combinada do alado-modos (coliseu, duelo)
+  // },
+  // "voltar_ao_corpo": {
+  //   "janela": "5min",         até quando depois da morte
+  //   "para": "bolsa",          "bolsa": perto da bolsa da morte; sem bolsa, onde morreu. "corpo": sempre onde morreu
+  //   "bolsa_ate": 100,         metros entre a bolsa e o lugar da morte
+  //   "por_morte": 1,           quantas voltas por morte
+  //   "altura": 100,            centímetros acima do lugar, para não chegar dentro do chão
+  //   "z_minimo": -20000,       mais fundo que isto (masmorra) não volta
+  //   "nao_chega_em": [],       zonas em que não se volta
+  //   "ponto": "",              id de um ponto do alado-teleportes: valem a contagem e as regras dele
+  //   "protecao_ao_chegar": true  false: tira a proteção de teleporte do alado-pvp
+  // },
+  // "achar_matador": {
+  //   "janela": "15min",
+  //   "direcao": true,          diz também a direção
+  //   "sozinha": false,         true: aparece sozinha quando a pessoa renasce. Não junta com "custo"
+  //   "z_minimo": -20000,
+  //   "marcador": { "ativo": false, "a_cada": "30s", "icone": 0, "tentativas": 3 }   no mapa da guilda inteira
+  // },
+
+  // Aparece no !vantagens
+  "na_lista": true,
+
+  // Os textos que mudam só nesta vantagem
+  "textos": { "ligou": "{vantagem} por {tempo}. Boa viagem!" }
+}

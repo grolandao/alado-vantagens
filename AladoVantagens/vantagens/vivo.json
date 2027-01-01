@@ -1,0 +1,24 @@
+{
+  "ativo": false,
+  "nome": "Vivo",
+  "descricao": "Por um tempo, você e os outros jogadores não se ferem. Bichos, chefes e raids ferem normal.",
+  "efeito": "sem_pvp",
+  "comando": { "ativo": true, "nome": "vivo", "apelidos": [], "ajuda": "por um tempo, sem dano entre você e os outros jogadores", "escondido": false },
+  "regras": {
+    "quem": "todos",
+    "modos": [],
+    "nivel": { "de": 0, "ate": 250 },
+    "custo": {},
+    "espera": "1d",
+    "espera_conta": "do_fim",
+    "limite": { "usos": 0, "em": "1d" },
+    "em_combate": "barra",
+    "so_em": [],
+    "nao_em": []
+  },
+  "grupo": "",
+  "dura": { "tempo": "1h", "mortes": 0, "conta_fora": true, "so_no_modo": true },
+  "sem_pvp": { "pals_de_base": true, "zona_de_pvp": true, "luta_combinada": true },
+  "na_lista": true,
+  "textos": {}
+}

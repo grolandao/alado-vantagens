@@ -1,0 +1,6 @@
+// "avisos.antes_de_acabar" é um tempo
+{
+ "avisos": {
+  "antes_de_acabar": 60
+ }
+}

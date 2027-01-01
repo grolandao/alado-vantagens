@@ -1,0 +1,7 @@
+// "comando.nome" é um nome sem espaço
+{
+ "efeito": "sem_pvp",
+ "comando": {
+  "nome": "sem pvp"
+ }
+}

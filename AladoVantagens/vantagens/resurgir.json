@@ -1,0 +1,33 @@
+{
+  "ativo": false,
+  "nome": "Ressurgir",
+  "descricao": "Volta para perto da bolsa da sua última morte.",
+  "efeito": "voltar_ao_corpo",
+  "comando": { "ativo": true, "nome": "resurgir", "apelidos": [], "ajuda": "volta para perto da bolsa da sua última morte", "escondido": false },
+  "regras": {
+    "quem": "todos",
+    "modos": [],
+    "nivel": { "de": 0, "ate": 250 },
+    "custo": {},
+    "espera": "0s",
+    "espera_conta": "do_fim",
+    "limite": { "usos": 0, "em": "1d" },
+    "em_combate": "barra",
+    "so_em": [],
+    "nao_em": []
+  },
+  "grupo": "",
+  "voltar_ao_corpo": {
+    "janela": "5min",
+    "para": "bolsa",
+    "bolsa_ate": 100,
+    "por_morte": 1,
+    "altura": 100,
+    "z_minimo": -20000,
+    "nao_chega_em": [],
+    "ponto": "",
+    "protecao_ao_chegar": true
+  },
+  "na_lista": true,
+  "textos": {}
+}

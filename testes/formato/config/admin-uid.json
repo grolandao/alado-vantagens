@@ -1,0 +1,8 @@
+// "admin.uids" é uma lista de uids
+{
+ "admin": {
+  "uids": [
+   "123"
+  ]
+ }
+}

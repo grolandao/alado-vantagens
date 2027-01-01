@@ -1,0 +1,47 @@
+// Ao renascer, a pessoa vê sozinha onde está quem a matou, e a guilda vê no mapa.
+{
+  "ativo": true,
+  "nome": "Bússola",
+  "descricao": "Mostra onde está quem matou você, e marca no mapa da guilda.",
+  "efeito": "achar_matador",
+  "comando": {
+    "ativo": true,
+    "nome": "bussola",
+    "apelidos": [],
+    "ajuda": "onde está quem matou você",
+    "escondido": false
+  },
+  "regras": {
+    "quem": "todos",
+    "modos": [],
+    "nivel": {
+      "de": 0,
+      "ate": 250
+    },
+    "custo": {},
+    "espera": "0s",
+    "espera_conta": "do_fim",
+    "limite": {
+      "usos": 0,
+      "em": "1d"
+    },
+    "em_combate": "deixa",
+    "so_em": [],
+    "nao_em": []
+  },
+  "grupo": "",
+  "achar_matador": {
+    "janela": "15min",
+    "direcao": true,
+    "sozinha": true,
+    "z_minimo": -20000,
+    "marcador": {
+      "ativo": true,
+      "a_cada": "30s",
+      "icone": 0,
+      "tentativas": 3
+    }
+  },
+  "na_lista": true,
+  "textos": {}
+}

@@ -1,0 +1,7 @@
+// "sem_pvp" só vale com "efeito": "sem_pvp"
+{
+ "efeito": "guardar_itens",
+ "sem_pvp": {
+  "pals_de_base": true
+ }
+}

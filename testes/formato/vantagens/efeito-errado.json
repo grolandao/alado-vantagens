@@ -1,0 +1,4 @@
+// "efeito" só pode ser "guardar_itens" ou "sem_pvp"
+{
+ "efeito": "invencivel"
+}
